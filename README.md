@@ -12,6 +12,7 @@ Part of the course project in *Machine Learning for Media Technology*.
 | `model.eim` | Trained Edge Impulse model (macOS, x86_64, float32, run through Rosetta) |
 | `Dataset card.pdf` | How the data was collected, and its limitations |
 | `screenshots/` | Edge Impulse results: training settings, test metrics, live visual example |
+| `arcana_TD_node_structure.toe` | TouchDesigner project file showing the node structure without images. |
 
 No photos are included. They show the author's home and face.
 
