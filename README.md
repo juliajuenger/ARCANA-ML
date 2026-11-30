@@ -11,7 +11,7 @@ Part of the course project in *Machine Learning for Media Technology*.
 | `tarot_osc.py` | Live pipeline: webcam, model, voting, OSC |
 | `model.eim` | Trained Edge Impulse model (macOS, x86_64, float32, run through Rosetta) |
 | `Dataset card.pdf` | How the data was collected, and its limitations |
-| `screenshots/` | Edge Impulse results: training, confusion matrix, test metrics, deployment |
+| `screenshots/` | Edge Impulse results: training settings, test metrics, live visual example |
 
 No photos are included. They show the author's home and face.
 
